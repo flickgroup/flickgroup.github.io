@@ -57,8 +57,8 @@ List of group members
     <div class="col-sm mt-3 mt-md-0">
         <img src="{{ 'assets/img/leo2.jpg' | relative_url }}" class="people-photo z-depth-1" alt="Leonardo dos Anjos Cunha">
     <figcaption class="caption">
-    <h4>Leonardo dos Anjos Cunha</h4>
-    <h5>Assistant Professor of Chemistry and Biochemistry, Bates College (former Postdoc CCQ)</h5>
+    <h4><a href="https://www.bates.edu/faculty/profile/leonardo-dos-anjos-cunha/">Leonardo dos Anjos Cunha</a></h4>
+    <h5>Assistant Professor of Chemistry and Biochemistry, Bates College</h5>
         Ph.D. in Chemistry University of California Berkeley (2023)<br/>
         M.Sc. in Physics Instituto Tecnologico de Aeronautica (2018)<br/>
         B.S.  in Electronics Engineering Instituto Tecnologico de Aeronautica (2017)
@@ -80,6 +80,8 @@ List of group members
 ## Visiting Students
 
 **Lea Hauswirth** (CCQ Summer Intern 2026/NYU Graduate Student)
+
+**[Koray Aydogan](https://cse.umn.edu/physics/koray-aydogan)** (University of Minnesota, Graduate Student in Head-Marsden group 2026-)
 
 **Jonas Vinther** (Kopenhagen University Graduate Student 2025-)
 
