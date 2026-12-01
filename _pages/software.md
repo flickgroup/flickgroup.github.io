@@ -8,7 +8,7 @@ nav_order: 3
 related_publications: true
 ---
 
-Various software libraries to treat electronic structure problems and strong light-matter interactions are developed in the Flick Group. We list a selection below.
+Various software libraries to treat electronic structure problems and strong light-matter interactions are developed in the Flick Group. We list a selection below. See our group's [GitHub page](https://github.com/flickgroup) for a complete list of software libraries.
 
 ## PhotonPilot
 
