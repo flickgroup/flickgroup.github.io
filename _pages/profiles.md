@@ -73,6 +73,10 @@ List of group members
 
 **Leon G Orlov-Sullivan**  (CCNY Undergraduate Physics 2024-)
 
+## Masters Students
+
+**Charles W. Wade** (CCNY Physics Masters Program 2026-)
+
 ## Visiting Students
 
 **Lea Hauswirth** (CCQ Summer Intern 2026/NYU Graduate Student)
