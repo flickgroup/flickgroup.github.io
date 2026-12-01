@@ -81,11 +81,11 @@ nav_order: 4
 
 **[Koray Aydogan](https://cse.umn.edu/physics/koray-aydogan)** (University of Minnesota, Graduate Student in Head-Marsden group 2026-)
 
-**Lea Hauswirth** (CCQ Summer Intern 2026/NYU Graduate Student)
+**Lea Hauswirth** (NYU, Graduate Student and CCQ Summer Intern 2026)
 
-**Jonas Vinther** (Kopenhagen University Graduate Student 2025-)
+**Jonas Vinther** (Kopenhagen University, Graduate Student 2025-)
 
-**Yifan Li** (Princeton University Graduate Student 2024-)
+**Yifan Li** (Princeton University, Graduate Student 2024-)
 
 ## Past group members
 
